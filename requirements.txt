@@ -1,0 +1,9 @@
+# Dependencies for the project
+
+fastapi
+uvicorn
+sqlalchemy
+passlib[bcrypt]
+python-jose[cryptography]
+pydantic[email]
+pytz
